@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Skills Test</title>
+</head>
+<body>
+    <h1>𝔽𝕠𝕠𝕕 𝕆𝕣𝕕𝕖𝕣𝕚𝕟𝕘 𝕊𝕪𝕤𝕥𝕖𝕞</h1>
+
+    <div class="menu">
+      <h3>Menu:</h3>
+      <label><input type="checkbox" value="Cinnamoroll Cake">𝙲𝚒𝚗𝚗𝚊𝚖𝚘𝚛𝚘𝚕𝚕 𝙲𝚊𝚔𝚎</label><br>
+      <label><input type="checkbox" value="Banana Cake">𝙱𝚊𝚗𝚊𝚗𝚊 𝙲𝚊𝚔𝚎</label><br>
+      <label><input type="checkbox" value="Chicken Tenders">𝙲𝚑𝚒𝚌𝚔𝚎𝚗 𝚃𝚎𝚗𝚍𝚎𝚛𝚜</label><br>
+      <label><input type="checkbox" value="Iced Tea">𝙸𝚌𝚎𝚍 𝚃𝚎𝚊</label><br>
+      <label><input type="checkbox" value="Cinnamoroll Latte">𝙲𝚒𝚗𝚗𝚊𝚖𝚘𝚛𝚘𝚕𝚕 𝙻𝚊𝚝𝚝𝚎</label><br>
+    </div>
+
+    <div class="details">
+      <h3>Customer Details:</h3>
+      <input id="name" type="text" placeholder="Name"><br>
+      <input id="address" type="text" placeholder="Address"><br>
+      <input id="contact" type="text" placeholder="Contact number"><br><br>
+      <button py-click="create_order">ℂ𝕣𝕖𝕒𝕥𝕖 𝕆𝕣𝕕𝕖𝕣</button>
+      <button py-click="refresh">ℝ𝔼𝔽ℝ𝔼𝕊ℍ</button>
+    </div>
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
